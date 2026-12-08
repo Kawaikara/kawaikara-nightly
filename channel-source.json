@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "channel": "nightly",
-  "version": "3.0.0-nightly.20261208.142.1.gbc78b830",
-  "tag": "v3.0.0-nightly.20261208.142.1.gbc78b830",
+  "version": "3.0.0-nightly.20261208.143.1.g59feabc1",
+  "tag": "v3.0.0-nightly.20261208.143.1.g59feabc1",
   "sourceRepository": "fabyday/kawaikara",
   "sourceBranch": "dev",
-  "sourceCommit": "bc78b8306c1ea09235112bebef1a89dc845fc34c",
-  "sourceRunId": "47863587370",
-  "sourceRunUrl": "https://github.com/fabyday/kawaikara/actions/runs/47863587370",
-  "createdAt": "2026-12-07T16:13:10.928Z"
+  "sourceCommit": "59feabc1df1cbdb2ce55c59e9712ed8b144dbc61",
+  "sourceRunId": "47983311138",
+  "sourceRunUrl": "https://github.com/fabyday/kawaikara/actions/runs/47983311138",
+  "createdAt": "2026-12-08T04:01:42.791Z"
 }
